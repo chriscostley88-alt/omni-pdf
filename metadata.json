@@ -1,0 +1,7 @@
+{
+  "name": "OmniPDF AI Studio",
+  "description": "A high-end file-to-PDF converter and editor powered by Gemini AI, featuring smart text extraction, AI rewriting, and professional PDF generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
